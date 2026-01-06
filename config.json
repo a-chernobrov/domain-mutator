@@ -1,0 +1,12 @@
+{
+  "depths": [1, 2, 3],
+  "templates": [
+    "{word}",
+    "{word}{word}",
+    "{word}-{word}",
+    "{word}{word}{word}",
+    "{word}{word}-{word}",
+    "{word}-{word}{word}"
+
+  ]
+}
